@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom'
-import { CalendarCheck, Plus, Smartphone, Sparkles } from 'lucide-react'
+import { CalendarCheck, Gift, Smartphone, Sparkles } from 'lucide-react'
 import { Badge, buttonStyles } from '@/components/ui'
 import { formatCurrency } from '@/lib/format'
 import { routes } from '@/lib/routes'
@@ -76,15 +76,15 @@ export function BalanceCard() {
         </div>
 
         <Link
-          to={routes.reload}
+          to={routes.rewards}
           className={buttonStyles({
             variant: 'accent',
             size: 'md',
             className: 'shrink-0',
           })}
         >
-          <Plus className="size-4" aria-hidden="true" />
-          Reload now
+          <Gift className="size-4" aria-hidden="true" />
+          Redeem Rewards
         </Link>
       </div>
     </section>

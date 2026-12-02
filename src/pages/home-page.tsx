@@ -1,10 +1,11 @@
 import { Link } from 'react-router-dom'
-import { Gift, Sparkles } from 'lucide-react'
+import { ArrowRight, Gift, Sparkles } from 'lucide-react'
 import { Badge, buttonStyles, Card, SectionHeader } from '@/components/ui'
 import { PageContainer } from '@/components/layout/page-container'
 import { TransactionItem } from '@/features/history/components/transaction-item'
 import { BalanceCard } from '@/features/home/components/balance-card'
 import { QuickActions } from '@/features/home/components/quick-actions'
+import { PromoBanner } from '@/features/home/components/promo-banner'
 import { SpendingTracker } from '@/features/home/components/spending-tracker'
 import { PlanCard } from '@/features/plans/components/plan-card'
 import { getCashbackStatus } from '@/features/rewards/rewards-data'
@@ -39,6 +40,8 @@ export function HomePage() {
         <section aria-label="Quick actions">
           <QuickActions />
         </section>
+
+        <PromoBanner />
 
         <SpendingTracker />
 
@@ -114,22 +117,20 @@ export function HomePage() {
               </div>
 
               <div className="mt-6 flex items-center justify-between gap-3">
+                <span className="inline-flex items-center gap-1.5 text-[0.6875rem] font-bold uppercase tracking-wide text-brand-900/70">
+                  <Sparkles className="size-3.5" aria-hidden="true" />
+                  {user.points.toLocaleString()} points earned
+                </span>
                 <Link
                   to={routes.rewards}
-                  className="inline-flex items-center gap-1.5 rounded-pill px-2 py-1 text-[0.6875rem] font-bold uppercase tracking-wide text-brand-900/70 transition hover:bg-white/30"
-                >
-                  <Sparkles className="size-3.5" aria-hidden="true" />
-                  {user.points.toLocaleString()} points · View rewards
-                </Link>
-                <Link
-                  to={routes.plans}
                   className={buttonStyles({
                     variant: 'primary',
                     size: 'sm',
                     className: 'bg-brand-900 hover:bg-brand-950',
                   })}
                 >
-                  Browse plans
+                  Redeem Rewards
+                  <ArrowRight className="size-3.5" aria-hidden="true" />
                 </Link>
               </div>
             </div>

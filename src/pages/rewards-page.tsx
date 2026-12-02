@@ -223,6 +223,11 @@ export function RewardsPage() {
                       <p className="text-sm font-extrabold text-ink">
                         {reward.points.toLocaleString()} pts
                       </p>
+                      {!canRedeem && (
+                        <p className="mt-1 text-[0.6875rem] font-medium text-danger">
+                          You need {(reward.points - user.points).toLocaleString()} more points.
+                        </p>
+                      )}
                     </div>
                     <Button
                       type="button"
