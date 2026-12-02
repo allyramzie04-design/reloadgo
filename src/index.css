@@ -1,0 +1,278 @@
+@import 'tailwindcss';
+
+/* ------------------------------------------------------------------
+   ReloadGo Design System — tokens
+   Everything visual is driven from this block. Tailwind v4 exposes each
+   token as a utility (e.g. --color-brand -> bg-brand, text-brand).
+------------------------------------------------------------------- */
+@theme {
+  /* Typography */
+  --font-sans:
+    'Plus Jakarta Sans', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto,
+    'Helvetica Neue', Arial, sans-serif;
+
+  --text-caption: 0.75rem;
+  --text-caption--line-height: 1rem;
+  --text-caption--letter-spacing: 0.01em;
+
+  --text-body: 0.9375rem;
+  --text-body--line-height: 1.55;
+
+  --text-body-lg: 1.0625rem;
+  --text-body-lg--line-height: 1.55;
+
+  --text-subtitle: 1.125rem;
+  --text-subtitle--line-height: 1.4;
+  --text-subtitle--letter-spacing: -0.01em;
+  --text-subtitle--font-weight: 600;
+
+  --text-heading: 1.375rem;
+  --text-heading--line-height: 1.25;
+  --text-heading--letter-spacing: -0.02em;
+  --text-heading--font-weight: 700;
+
+  --text-title: 1.75rem;
+  --text-title--line-height: 1.15;
+  --text-title--letter-spacing: -0.025em;
+  --text-title--font-weight: 700;
+
+  --text-display: 2.5rem;
+  --text-display--line-height: 1.05;
+  --text-display--letter-spacing: -0.035em;
+  --text-display--font-weight: 800;
+
+  /* Brand blue */
+  --color-brand-50: #eff6ff;
+  --color-brand-100: #dbeafe;
+  --color-brand-200: #bfdbfe;
+  --color-brand-300: #93c5fd;
+  --color-brand-400: #4c93ee;
+  --color-brand-500: #1b6fd1;
+  --color-brand-600: #0756b8;
+  --color-brand-700: #064a9e;
+  --color-brand-800: #073b83;
+  --color-brand-900: #052c63;
+  --color-brand-950: #041f45;
+
+  --color-brand: #0756b8;
+  --color-brand-dark: #073b83;
+  --color-brand-deep: #052c63;
+
+  /* Accent yellow */
+  --color-accent-50: #fffbe6;
+  --color-accent-100: #fff6bf;
+  --color-accent-200: #ffed85;
+  --color-accent-300: #ffe14a;
+  --color-accent-400: #ffd500;
+  --color-accent-500: #e6c000;
+  --color-accent-600: #b89a00;
+
+  --color-accent: #ffd500;
+  --color-accent-soft: #fff6bf;
+
+  /* Neutrals & surfaces */
+  --color-canvas: #f5f7fa;
+  --color-surface: #ffffff;
+  --color-surface-muted: #f8fafc;
+  --color-ink: #0b1220;
+  --color-ink-soft: #334155;
+  --color-muted: #64748b;
+  --color-line: #e2e8f0;
+  --color-line-strong: #cbd5e1;
+
+  /* Feedback */
+  --color-success: #0e9f6e;
+  --color-success-soft: #e6f7f1;
+  --color-warning: #b45309;
+  --color-warning-soft: #fff4e5;
+  --color-danger: #dc2b2b;
+  --color-danger-soft: #fdecec;
+  --color-info: #0756b8;
+  --color-info-soft: #eff6ff;
+
+  /* Radii */
+  --radius-control: 0.875rem;
+  --radius-card: 1.25rem;
+  --radius-card-lg: 1.75rem;
+  --radius-pill: 999px;
+
+  /* Elevation */
+  --shadow-card: 0 1px 2px rgba(7, 59, 131, 0.04), 0 10px 30px -18px rgba(7, 59, 131, 0.28);
+  --shadow-float: 0 20px 45px -20px rgba(7, 59, 131, 0.45);
+  --shadow-nav: 0 -10px 30px -22px rgba(7, 59, 131, 0.4);
+
+  /* Motion */
+  --ease-out-soft: cubic-bezier(0.22, 1, 0.36, 1);
+  --animate-rise: rise 0.5s var(--ease-out-soft) both;
+  --animate-fade-in: fade-in 0.4s ease-out both;
+  --animate-face-scan: face-scan 1.6s ease-in-out infinite;
+  --animate-face-progress: face-progress 1.4s ease-in-out infinite;
+  --animate-face-check: face-check 0.5s var(--ease-out-soft) both;
+}
+
+/* Dark theme keeps the same brand identity with deeper surfaces. */
+:root[data-theme='dark'] {
+  color-scheme: dark;
+
+  --color-canvas: #0b1220;
+  --color-surface: #131c2b;
+  --color-surface-muted: #1a2536;
+  --color-ink: #f1f5f9;
+  --color-ink-soft: #cbd5e1;
+  --color-muted: #94a3b8;
+  --color-line: #263449;
+  --color-line-strong: #3a4a61;
+
+  --color-brand-50: #12294a;
+  --color-brand-100: #17345e;
+  --color-brand-200: #1d4477;
+  --color-brand-300: #3579cf;
+  --color-brand-400: #5b9bf0;
+  --color-brand-500: #7db3f5;
+  --color-brand-600: #4c93ee;
+  --color-brand-700: #75adf3;
+  --color-brand-800: #9cc6f7;
+
+  --color-brand: #6aa6f5;
+  --color-brand-dark: #9cc6f7;
+  --color-brand-deep: #c5ddfa;
+
+  --color-accent-50: #3a3000;
+  --color-accent-100: #4a3d00;
+  --color-accent-200: #665400;
+  --color-accent-300: #917800;
+  --color-accent-soft: #4a3d00;
+
+  --color-success-soft: #0f2e26;
+  --color-warning-soft: #37270f;
+  --color-danger-soft: #3b1d1d;
+  --color-info-soft: #12294a;
+
+  --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.3), 0 10px 30px -18px rgba(0, 0, 0, 0.8);
+  --shadow-float: 0 20px 45px -20px rgba(0, 0, 0, 0.85);
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes face-scan {
+  0%,
+  100% {
+    transform: translateY(-46px);
+    opacity: 0.35;
+  }
+  50% {
+    transform: translateY(46px);
+    opacity: 1;
+  }
+}
+
+@keyframes face-progress {
+  from {
+    transform: translateX(-110%);
+  }
+  to {
+    transform: translateX(320%);
+  }
+}
+
+@keyframes face-check {
+  from {
+    opacity: 0;
+    transform: scale(0.75);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* ------------------------------------------------------------------
+   Base styles
+------------------------------------------------------------------- */
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-canvas text-ink font-sans text-body antialiased;
+    min-height: 100svh;
+    overscroll-behavior-y: none;
+    text-rendering: optimizeLegibility;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply text-balance text-ink;
+  }
+
+  button,
+  a {
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  ::selection {
+    background: var(--color-accent-soft);
+    color: var(--color-brand-900);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-brand-600);
+    outline-offset: 2px;
+  }
+
+  /* Slim, unobtrusive scrollbars on desktop */
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: var(--color-line-strong) transparent;
+  }
+}
+
+/* ------------------------------------------------------------------
+   Utilities
+------------------------------------------------------------------- */
+@utility no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+@utility safe-bottom {
+  padding-bottom: calc(env(safe-area-inset-bottom, 0px) + 0.5rem);
+}
+
+@utility safe-top {
+  padding-top: env(safe-area-inset-top, 0px);
+}
+
+/* Subtle dotted texture used behind hero surfaces */
+@utility bg-dots {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.18) 1px, transparent 1px);
+  background-size: 14px 14px;
+}
