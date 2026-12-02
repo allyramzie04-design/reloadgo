@@ -5,7 +5,7 @@ import type { Plan, Transaction, UserProfile } from '@/types'
  * data layer (src/services) once the backend is introduced.
  */
 export const currentUser: UserProfile = {
-  name: 'Dr Alia',
+  name: 'Nur Aina binti Ahmad',
   phoneNumber: '012 345 6789',
   operator: 'CelcomDigi',
   balance: 24.5,

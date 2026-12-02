@@ -103,7 +103,7 @@ export function RegisterPage() {
           label="Full name"
           name="name"
           autoComplete="name"
-          placeholder="Dr Alia"
+          placeholder="Nur Aina binti Ahmad"
           value={name}
           onChange={(event) => {
             setName(event.target.value)

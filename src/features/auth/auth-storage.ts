@@ -7,8 +7,8 @@ const ACCOUNTS_KEY = 'reloadgo.accounts.v1'
 const PROFILES_KEY = 'reloadgo.profiles.v1'
 const PASSWORDS_KEY = 'reloadgo.passwords.v1'
 
-const DEMO_DISPLAY_NAME = 'Dr Alia'
-const DEMO_EMAIL = 'dr-alia@reloadgo.app'
+const DEMO_DISPLAY_NAME = 'Nur Aina binti Ahmad'
+const DEMO_EMAIL = 'nuraina@reloadgo.app'
 
 export const DEMO_CREDENTIALS = {
   email: DEMO_EMAIL,

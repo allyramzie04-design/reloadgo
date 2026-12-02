@@ -27,7 +27,7 @@ export function HomePage() {
             Prepaid dashboard
           </p>
           <h1 className="mt-1 text-title text-ink">
-            Hi, {user.name} 👋
+            Hi, {user.name.trim().split(/\s+/).slice(0, 2).join(' ')} 👋
           </h1>
           <p className="mt-1 text-body text-muted">
             Here is your prepaid snapshot. Stay connected for less.

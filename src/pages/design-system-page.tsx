@@ -286,9 +286,9 @@ export function DesignSystemPage() {
               <div className="flex items-center gap-4 border-t border-line/70 pt-5">
                 <Logo />
                 <span className="h-8 w-px bg-line" aria-hidden="true" />
-                <Avatar name="Dr Alia" size="sm" />
-                <Avatar name="Dr Alia" size="md" />
-                <Avatar name="Dr Alia" size="lg" />
+                <Avatar name="Nur Aina binti Ahmad" size="sm" />
+                <Avatar name="Nur Aina binti Ahmad" size="md" />
+                <Avatar name="Nur Aina binti Ahmad" size="lg" />
               </div>
             </Card>
           </div>
